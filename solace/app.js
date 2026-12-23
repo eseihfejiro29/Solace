@@ -1,0 +1,1 @@
+(function(){var c=window.SOLACE||{};document.querySelectorAll("a[data-book],a.fab").forEach(function(a){var p=a.getAttribute("data-provider"),u=(p&&c.providers&&c.providers[p])||c.bookingUrl;if(u){a.href=u;a.target="_blank";a.rel="noopener"}})})();
